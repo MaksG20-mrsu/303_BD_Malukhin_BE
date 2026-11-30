@@ -241,7 +241,7 @@ GROUP BY m.id, strftime('%Y-%m', w.work_date);
 
 INSERT INTO masters (last_name, first_name, middle_name, phone, hire_date, dismissal_date, percent) VALUES
     ('Жидунов',   'Дмитрий', 'Алексеевич', '+79014880001', '2023-02-11', NULL,         35),
-    ('Марков', 'Давид',  'Ренатович',   '+79012280002', '2032-08-02', NULL,         30),
+    ('Марков', 'Давид',  'Ренатович',   '+79012280002', '2023-08-02', NULL,         30),
     ('Высоцкий', 'Александр','Олегович',   '+79013280003', '2020-04-03', '2026-09-30', 25);
 
 INSERT INTO master_schedules (master_id, weekday, start_time, end_time) VALUES
